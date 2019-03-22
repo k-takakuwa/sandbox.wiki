@@ -1,1 +1,1 @@
-Welcome to the sandbox-github wiki!
+Welcome to the sandbox wiki!
